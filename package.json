@@ -1,7 +1,10 @@
 {
   "dependencies": {
     "@tailwindcss/vite": "^4.2.1",
+<<<<<<< HEAD
     "axios": "^1.13.6",
+=======
+>>>>>>> b0ecc3f04fd5708a45994352abccf65b6920d8d9
     "tailwindcss": "^4.2.1"
   }
 }
